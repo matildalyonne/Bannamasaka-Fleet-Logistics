@@ -115,7 +115,7 @@ CREATE TABLE maintenance (
     FOREIGN KEY (staffID) REFERENCES staff(staffID),
     FOREIGN KEY (vehicleID) REFERENCES vehicle(vehicleID),
     FOREIGN KEY (driverID) REFERENCES driver(staffID),
-    FOREIGN KEY (mechanicID) REFERENCES staff(staffID)
+    FOREIGN KEY (mechanicID) REFERENCES nonDriving(staffID)
 );
 
 create table insurance (
