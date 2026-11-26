@@ -1,3 +1,4 @@
+-- Active: 1730979153658@@127.0.0.1@3306@bfl
 use bfl;
 
 alter Table staff
@@ -46,11 +47,3 @@ add constraint chk_premium check (premiumAmount > 0);
 
 alter table payment
 add constraint chk_amount check (amount > 0);
-
-use bfl;
-
-alter table staff    drop check chk_email, drop check chk_phone;
-alter table vehicle  drop check chk_numberPlate, drop check chk_VIN;
-alter table driver   drop check license_check;
-alter table customer drop check chk_phone_customer, drop check chk_email_customer;
-alter table insurance drop check chk_policyNumber;
