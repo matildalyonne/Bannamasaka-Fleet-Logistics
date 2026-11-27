@@ -201,11 +201,11 @@ AFTER UPDATE ON trip
 FOR EACH ROW
 BEGIN
     
-    IF IF OLD.status <> NEW.status AND NEW.status = 'en route' THEN
+    IF OLD.status <> NEW.status AND NEW.status = 'en route' THEN
         UPDATE vehicle SET status = 'in use' WHERE vehicleID = NEW.vehicleID;
     END IF;
 
-    IF OLD.status <> NEW.status AND NEW.status = 'COMPLETED' THEN
+    IF OLD.status <> NEW.status AND NEW.status = 'completed' THEN
         UPDATE vehicle SET status = 'available', odometer = NEW.odometerFinish WHERE vehicleID = NEW.vehicleID;
     END IF;
 END//
