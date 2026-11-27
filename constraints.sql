@@ -1,4 +1,3 @@
--- Active: 1730979153658@@127.0.0.1@3306@bfl
 use bfl;
 
 alter Table staff
